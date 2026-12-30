@@ -54,8 +54,6 @@ jupyter lab notebooks/ILSVM.ipynb
 - **Full run:** download the dataset from [Hugging Face](https://huggingface.co/datasets/glnmario/ECHR) and save it as `data/raw/ECHR_Dataset.csv`. It is too large for this repository.
 - **Without the raw dataset:** run Section 0 and then continue from the *Resume Point* before Section 11. It uses the files in this repository.
 
-The CNN and LSTM folds are loaded from `results/sample_baselines/models`. Delete `cnn_folds` and `lstm_folds` to train them again.
-
 ## License
 
 The code is released under the MIT License.
