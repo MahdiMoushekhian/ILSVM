@@ -1,0 +1,5 @@
+Selector,Final length (k),Min misclassification (%),Accuracy (%)
+INCA,100,28.000000000000004,72.0
+IC2,478,21.299999999999997,78.7
+IRF,285,25.8,74.2
+ImRMR,518,21.9,78.10000000000001

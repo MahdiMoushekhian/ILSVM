@@ -1,0 +1,22 @@
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw and full-size data (larger than the GitHub limit)
+data/*
+!data/sample.csv
+!data/processed/
+data/processed/*
+!data/processed/Sample_Preprocessed.csv
+
+# Earlier versions of the notebook and their results
+notebooks/*
+!notebooks/ILSVM.ipynb
+results/*
+!results/sample_baselines/
+
+# Local files
+report/
+logo/images1.png
+*.pdf
+.env
